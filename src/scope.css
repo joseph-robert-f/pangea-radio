@@ -1,0 +1,22 @@
+.pa-score-scope {
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  overflow:hidden;
+  isolation:isolate;
+  background:#041512;
+}
+.pa-score-scope canvas {
+  position:absolute;
+  inset:0;
+  display:block;
+  width:100%;
+  height:100%;
+}
+.pa-score-scope::after {
+  content:'';
+  position:absolute;
+  inset:0;
+  background:repeating-linear-gradient(0deg,#0002 0 1px,transparent 1px 3px);
+  box-shadow:inset 0 1px 4px #0008,inset 0 0 14px #0003;
+}

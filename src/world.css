@@ -1,0 +1,131 @@
+.world{margin-top:22px}
+.world .inside{display:grid;grid-template-columns:minmax(0,1.93fr) minmax(316px,1fr);grid-template-rows:auto auto;gap:12px 16px}
+.toolbar,.filters,.lookup,.legend,.legend span,.station,.station-icon,.map-tag{display:flex;align-items:center}
+.toolbar{justify-content:space-between;gap:8px}
+.filters,.shuffle,.station,.lookup input{font-size:14px}
+.filters{gap:4px}
+.filters .raised,.shuffle{padding:0 13px}
+.lookup{padding-left:12px;gap:10px;min-width:0;color:#514c72}
+.lookup input{min-height:44px;flex:1;min-width:0;color:#221d44;scroll-margin-top:12px}
+.lookup input:focus-visible{outline:0}
+.lookup:focus-within{outline:3px solid var(--blue);outline-offset:1px}
+.lookup input::placeholder{color:#645e7f}
+.lookup input::-webkit-search-cancel-button{display:none}
+.map-wrap{min-width:0}
+.map-field{background:#130d3e;overflow:clip}
+.map{width:100%;overflow:clip;position:relative;aspect-ratio:2.23;min-height:246px;cursor:crosshair;isolation:isolate;touch-action:pan-y pinch-zoom}
+.map:focus-visible{outline:3px solid var(--yellow);outline-offset:-4px}
+.map canvas{display:block;position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.map>*{pointer-events:none}
+.city-dot{position:absolute;width:0;height:0;transform:translate(-50%,-50%);display:grid;place-items:center}
+.city-dot svg{position:absolute;stroke:#181134;stroke-width:5;paint-order:stroke fill;filter:drop-shadow(0 0 3px currentColor)}
+.city-dot[aria-selected=true],.city-dot.selected{z-index:1}
+.city-dot.day{color:#ffed71}
+.city-dot.night{color:#79fbff}
+.city-dot.muted{color:#b1abc9}
+.city-dot[aria-selected=true]{color:#ff638f}
+.city-dot.selected svg{stroke:white;stroke-width:5}
+.map-tag{position:absolute;pointer-events:auto;cursor:default;user-select:none;font-size:13px;font-weight:800;z-index:3;gap:8px;background:#ffec94;color:#221948;padding:4px 8px;border:2px solid #1a113d;white-space:nowrap;box-shadow:2px 2px #11092f;width:max-content;max-width:min(150px,100% - 8px)}
+.map-tag b{overflow:hidden;text-overflow:ellipsis}
+.map-tag span{font:500 12px var(--mono)}
+.legend{gap:18px;padding:10px 3px 0;font-size:13px;font-weight:650;color:#433b64}
+.legend span{gap:5px}
+.legend .day svg{color:#ffdf56}
+.legend .night svg{color:#70fcff}
+.legend .tuned svg{color:#ff618e}
+.legend svg{stroke:#241f4a;stroke-width:4;paint-order:stroke fill}
+.directory{height:100%;max-height:0;min-height:100%;overflow-y:auto;overscroll-behavior:contain;scrollbar-color:#9992c9 #eceaf7;scrollbar-width:thin}
+.station{min-height:61px;padding-right:4px;gap:0}
+.station+.station{border-top:1px solid #e5e1f5}
+.station:nth-child(even){background:#f5f4fb}
+.station:hover,.station:focus-within{background:#e9e6fa}
+.station .choose{min-width:0;text-align:left;flex:1;gap:12px;padding:8px 5px 8px 14px;min-height:58px}
+/* Focus can redraw the filled star during a tap. Keep the button as its target. */
+.pin svg{pointer-events:none}
+.station-icon{color:var(--blue);width:24px;justify-content:center}
+.city-name{min-width:0;flex:1;overflow-wrap:anywhere}
+.city-name b,.station small,.reading b{display:block;line-height:1.25}
+.city-name b{font-size:16px;font-weight:750}
+.station small{margin-top:3px;font-size:12px;font-weight:500;color:#5b5375}
+.reading{text-align:right;white-space:nowrap}
+.reading b{font:500 14px var(--mono)}
+.station.listening{background:var(--blue);color:white}
+.listening .pin,.listening small,.listening .station-icon{color:#fff}
+.listening .pin[data-pinned=true],.listening .pin:hover{color:var(--yellow)}
+.station button:focus-visible{outline-offset:-4px}
+.listening button:focus-visible{outline-color:var(--yellow)}
+.empty{display:grid;justify-items:center;align-content:center;gap:12px;min-height:100%;text-align:center;font-size:14px;padding:24px}
+.search-state{padding:12px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.world-warning{grid-column:1/-1;margin:0}
+.world-warning button{text-decoration:underline}
+@media(max-width:1060px){
+  .filters .raised,.shuffle{padding-inline:10px}
+  .shuffle span{display:none}
+  .world .inside{grid-template-columns:minmax(0,1.8fr) minmax(294px,1fr);gap:10px}
+  .legend{font-size:12px;gap:12px}
+  .filters .raised{flex:1}
+  .filters{flex:auto}
+}
+@media(max-width:915px){
+  .filters .raised{padding-inline:6px}
+  .filters svg{display:none}
+  .station .choose{gap:8px;padding-left:10px}
+  .map{aspect-ratio:1.75}
+}
+@media(max-width:790px){
+  .world .inside{grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(4,auto)}
+  .map{aspect-ratio:2.3;min-height:0}
+  .lookup{grid-row:3}
+  .lookup input{font-size:16px}
+  .directory{height:320px;max-height:48vh;min-height:240px}
+  .filters svg{display:block}
+  .legend{padding:6px 2px 2px}
+  .shuffle span{display:inline}
+}
+@media(max-width:615px){
+  .shuffle span{display:none}
+  .map{aspect-ratio:1.9}
+  .city-dot svg{width:12px}
+  .city-dot[aria-selected=true] svg{width:16px}
+}
+@media(max-width:505px){
+  .world{margin-top:16px}
+  .filters{gap:2px}
+  .filters svg,.filters .raised>span{display:none}
+  .toolbar{gap:5px}
+  .filters .raised{font-size:13px;padding-inline:4px;flex:1 0 auto}
+  .shuffle{padding:0}
+  .map{aspect-ratio:1.73;min-height:150px}
+  .map-tag{padding:2px 6px;font-size:12px;line-height:16px}
+  .map-tag span{display:none}
+  .legend{justify-content:center;gap:21px}
+  .station .choose{padding-left:8px}
+  .city-name b{font-size:15px}
+  .city-dot svg{width:11px}
+  .city-dot[aria-selected=true] svg{width:14px}
+}
+@media(max-width:360px){
+  .map-tag{padding-block:1px}
+  .filters .raised{padding-inline:2px;font-size:12px}
+  .toolbar{gap:3px}
+  .station-icon{width:20px}
+  .reading b{font-size:13px}
+  .station .choose{gap:6px}
+}
+
+
+/* Trace a selected station to its horizontal and vertical coordinates. */
+.tuner-sight{position:absolute;width:0;height:0}
+.tuner-sight:before,.tuner-sight:after{content:'';position:absolute;opacity:.56}
+.tuner-sight:before{left:-100vw;width:200vw;height:1px;background:repeating-linear-gradient(90deg,#fff8c9 0 3px,transparent 3px 7px)}
+.tuner-sight:after{top:-100vh;height:200vh;width:1px;background:repeating-linear-gradient(0deg,#fff8c9 0 3px,transparent 3px 7px)}
+.city-dot[aria-selected=true] svg{filter:drop-shadow(0 0 6px #ff4885)}
+.city-dot[aria-selected=true]{z-index:2}
+.map-tag{border-color:#1c1742;box-shadow:0 0 0 1px #ffeb90,3px 3px #120c36}
+.station.listening{box-shadow:inset 4px 0 var(--yellow)}
+.station.listening .choose:hover{text-decoration:underline;text-underline-offset:4px}
+.map:focus-visible .city-dot.selected svg{stroke:var(--yellow)}
+@media(prefers-reduced-motion:no-preference){
+ .tuner-sight{transition:top .24s ease,left .24s ease}
+ .station:not(.listening){transition:background .12s}
+}

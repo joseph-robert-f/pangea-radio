@@ -1,0 +1,38 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+.vite/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.dev.vars*
+.wrangler/
+.npmrc
+*.pem
+*.key
+.openai/*
+!.openai/hosting.json
+
+# Local listening sessions, recordings and reports
+*.nosync/
+auditions/
+recordings/
+reports/
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.aiff
+*.ogg
+*.webm
+*.mp4
+*-key.json
+playwright-report/
+test-results/
+
+# Local tooling
+.DS_Store
+*.log
