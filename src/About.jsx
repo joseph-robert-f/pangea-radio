@@ -132,6 +132,7 @@ const Notes = memo(function Notes({ station, weather }) {
       <details><summary>What data does Pangea use?</summary>
         <p>If you don’t pick a home city, <a href="https://www.geojs.io/privacy/" target="_blank" rel="noreferrer">GeoJS</a> estimates your city from your IP address. A VPN can change the estimate. Pangea doesn’t use GPS or your microphone.</p>
         <p>Open-Meteo gets your city searches and the coordinates of cities on the radio. City names come from <a href="https://www.geonames.org/" target="_blank" rel="noreferrer">GeoNames</a>. These services can see your IP address.</p>
+        <p>Cloudflare hosts Pangea. Its <a href="https://developers.cloudflare.com/web-analytics/about/" target="_blank" rel="noreferrer">Web Analytics</a> counts page views and measures load times without using cookies.</p>
         <p>This tab keeps the estimate and weather readings. Your browser saves the home city you pick, your pins, style, mix and units. Pangea doesn’t save your IP address in your browser.</p>
       </details>
     </div>
