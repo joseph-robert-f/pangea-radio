@@ -203,3 +203,7 @@ Pangea Radio has no accounts. It does not use GPS or your microphone. If you do 
 ## Credits
 
 [Open-Meteo](https://open-meteo.com/) supplies the weather and the city search, with place data from [GeoNames](https://www.geonames.org/). [Natural Earth](https://www.naturalearthdata.com/) supplies the map data. See [the full credits](THIRD-PARTY.md) for the libraries, fonts, icons and licenses.
+
+## License
+
+Pangea Radio is available under the [MIT License](LICENSE). The libraries, fonts, icons and map data keep [their own licenses](THIRD-PARTY.md).
