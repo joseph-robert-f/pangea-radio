@@ -198,7 +198,7 @@ Cloudflare manages both domains. Staging adds `scripts/staging-headers` to disco
 
 ## Privacy
 
-Pangea Radio has no accounts. It does not use GPS or your microphone. If you do not pick a home city, [GeoJS](https://www.geojs.io/privacy/) estimates one from your IP address. [Open-Meteo](https://open-meteo.com/) receives your city searches and the coordinates of the cities on the radio. The live site also loads the Cloudflare Web Analytics script. Your settings stay in your browser.
+Pangea Radio has no accounts. It does not use GPS or your microphone. If you do not pick a home city, [GeoJS](https://www.geojs.io/privacy/) estimates one from your IP address. [Open-Meteo](https://open-meteo.com/) receives your city searches and the coordinates of the cities on the radio. Cloudflare hosts the live site, and its [Web Analytics](https://developers.cloudflare.com/web-analytics/about/) script counts page views and measures load times without cookies. Your settings stay in your browser.
 
 ## Credits
 
