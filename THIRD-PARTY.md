@@ -22,7 +22,7 @@ The following three fonts come from Fontsource 5.3.1 under the SIL Open Font Lic
 | `@iconify-json/ic` 1.2.4 | [Google Material Icons by the Material Design Authors](https://github.com/material-icons/material-icons) | [Apache 2.0](licenses/Apache-2.0.txt) |
 | `@iconify/react` 6.0.5 | Vjacheslav Trushkin | [MIT](licenses/Iconify-React-MIT.txt) |
 | `react` and `react-dom` 19.2.0, `scheduler` 0.27.0 | Meta Platforms, Inc. and affiliates | [MIT](licenses/React-MIT.txt) |
-| `vite` 6.4.2 | VoidZero Inc. and Vite contributors | [MIT](licenses/Vite-MIT.txt) |
+| `vite` 6.4.6 | VoidZero Inc. and Vite contributors | [MIT](licenses/Vite-MIT.txt) |
 | `@vitejs/plugin-react` 5.0.4 | Yuxi (Evan) You and Vite contributors | [MIT](licenses/Vite-React-MIT.txt) |
 
 ## Reference textures
